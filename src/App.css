@@ -1,0 +1,66 @@
+.card-container {
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+.skill-card {
+  background: white;
+  padding: 30px;
+  max-width: 600px;
+  width: 100%;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  text-align: left;
+}
+
+.card-header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  color: #333;
+}
+
+.author-name {
+  color: #666;
+  margin: 5px 0 30px 0;
+  font-size: 1.1rem;
+}
+
+.skill-image {
+  width: 100%;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.skill-title {
+  font-size: 1.6rem;
+  margin: 10px 0;
+  color: #000;
+}
+
+.skill-description {
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.card-footer {
+  display: flex;
+  gap: 15px;
+}
+
+.nav-button {
+  background-color: #1976d2;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+}
+
+.nav-button:hover {
+  background-color: #1565c0;
+}
